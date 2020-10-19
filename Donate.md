@@ -1,4 +1,4 @@
-You may donate to me via paypal (ilyaigpetrov@gmail.com).  
+You may donate to me via paypal (ilyaigpetrov@gmail.com) or [liberapay](https://liberapay.com/ilyaigpetrov).  
 Please, leave a note that you donate for copy-unicode-urls extension.
 
 __Donated in total:__
