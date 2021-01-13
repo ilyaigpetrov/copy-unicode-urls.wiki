@@ -1,3 +1,5 @@
+Every donation, even less than 1$, is appreciated.
+
 You may donate to me via:
 1) Paypal (ilyaigpetrov@gmail.com).
 2) [Liberapay](https://liberapay.com/ilyaigpetrov).
