@@ -10,6 +10,7 @@ Please, leave a note that you donate for copy-unicode-urls extension.
 
 __Donated in total:__
 
-10$ (24.03.2020).
+- 10$ (24.03.2020).
+- 300rub (4$) (26.02.2021).
 
 Если вы из России, то вы можете пожертвовать мне через эту страницу моего другого проекта: https://rebrand.ly/ac-donate.
