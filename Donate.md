@@ -1,6 +1,6 @@
 Every donation, even less than 1$, is appreciated.
 
-__UPD__: Because of sanctions against Russia I can't accept donations in PayPal or many other platforms. However I accept crypto and stable currencies -- let me know if you wish to donate using these means.
+__UPD__: Because of sanctions against Russia I can't accept donations in PayPal or many other platforms. However I accept crypto and stable currencies -- let me know if you wish to donate using these means. You may try https://blockchain.com.
 
 __Donated in total:__
 
