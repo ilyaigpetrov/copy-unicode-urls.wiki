@@ -1,12 +1,6 @@
 Every donation, even less than 1$, is appreciated.
 
-You may donate to me via:
-1) Paypal (ilyaigpetrov@gmail.com).
-2) [Liberapay](https://liberapay.com/ilyaigpetrov).
-3) [Patreon](https://www.patreon.com/ilyaigpetrov).
-4) Skrill (ilyaigpetrov@gmail.com).
-
-Please, leave a note that you donate for copy-unicode-urls extension.
+__UPD__: Because of sanctions against Russia I can't accept donations in PayPal or many other platforms. However I accept crypto and stable currencies -- let me know if you wish to donate using these means.
 
 __Donated in total:__
 
