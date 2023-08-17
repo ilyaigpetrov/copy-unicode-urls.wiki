@@ -1,0 +1,1 @@
+This page is for testing of copy-unicode-urls extension on GitHub urls.
